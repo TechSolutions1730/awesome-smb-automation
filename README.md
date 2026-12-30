@@ -10,6 +10,7 @@ Maintained by [Tech Solutions](https://tech-solutions.co). Suggestions welcome: 
 - [Activepieces](https://github.com/activepieces/activepieces): open-source no-code automation.
 - [Huginn](https://github.com/huginn/huginn): agents that watch the web and act on your behalf.
 - [Robot Framework](https://github.com/robotframework/robotframework): generic automation and RPA-style testing framework.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi): compare recorded steps across two runs to see where an automation’s reported token usage changed. [Importable workflow](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)
 
 ## ERP, accounting and inventory
 
